@@ -1,0 +1,168 @@
+node_modules
+# Keep environment variables out of version control
+.env
+
+/src/generated/prisma
+# Node modules
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Build output
+dist/
+build/
+out/
+*.tsbuildinfo
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+*.env
+
+# Prisma
+prisma/migrations/*.sql
+prisma/dev.db
+prisma/dev.db-journal
+
+# Python
+ml-service/venv/
+ml-service/__pycache__/
+ml-service/*.pyc
+ml-service/*.pyo
+ml-service/*.pyd
+ml-service/.Python
+ml-service/pip-log.txt
+ml-service/pip-delete-this-directory.txt
+ml-service/.pytest_cache/
+ml-service/.coverage
+ml-service/htmlcov/
+ml-service/*.egg-info/
+ml-service/dist/
+ml-service/build/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+
+# OS
+Thumbs.db
+Desktop.ini
+.DS_Store
+._*
+
+# Testing
+coverage/
+.nyc_output/
+*.lcov
+
+# TypeScript
+*.tsbuildinfo
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Backup files
+*.bak
+*.backup
+*~
+
+# Database
+*.db
+*.db-journal
+*.sqlite
+*.sqlite3
+
+# Jupyter Notebooks (si los usas)
+.ipynb_checkpoints/
+*.ipynb
+
+# Modelo cache de transformers (IMPORTANTE)
+ml-service/.cache/
+ml-service/transformers_cache/
+ml-service/torch_cache/
+
+# Archivos grandes de modelos (opcional, si no quieres subirlos)
+# ml-service/*.bin
+# ml-service/*.safetensors
+# ml-service/*.onnx
+
+# Archivos de configuración local
+.npmrc
+.yarnrc
+
+# Lock files (opcional, según tu estrategia)
+# package-lock.json
+# yarn.lock
+# pnpm-lock.yaml
+
+# Scripts de testing con datos sensibles
+test-results/
+test-output/
+
+# Archivos compilados de Python
+*.pyc
+*.pyo
+*.pyd
+
+# Archivos de backup de editores
+*~
+*.swp
+*.swo
+.*.swp
+.*.swo
+
+# Archivos de sistema
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Archivos de documentación generados
+docs/_build/
+site/
+
+# Certificados y claves
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+
+# Archivos de configuración sensibles
+config.local.js
+config.local.json
+secrets.json
+
+# Carpetas de salida
+output/
+exports/
+
+# Archivos de prueba locales
+test-local/
+playground/
+sandbox/

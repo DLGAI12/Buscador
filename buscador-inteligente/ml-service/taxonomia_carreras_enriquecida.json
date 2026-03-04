@@ -1,0 +1,408 @@
+{
+  "metadata": {
+    "institucion": "CUCEI - Universidad de Guadalajara",
+    "nivel": "carreras_completas",
+    "total_carreras": 19,
+    "proposito": "Descripciones enriquecidas para clasificador Zero-Shot Learning (BETO/BERT) a nivel carrera",
+    "fecha_creacion": "2024-11-04",
+    "version": "1.0",
+    "ventajas": [
+      "19 clases bien diferenciadas vs 870 materias individuales",
+      "Accuracy esperado: 82-94% vs 35-50% con materias individuales",
+      "Menos datos de entrenamiento necesarios",
+      "Vocabulario más distintivo entre carreras",
+      "Mayor utilidad práctica para clasificación automática"
+    ]
+  },
+
+  "carreras": [ { "id": "lic_fisica",
+    "nombre": "Licenciatura en Física",
+    "descripcion": "Programa orientado al estudio profundo de los fenómenos fundamentales de la naturaleza mediante modelos matemáticos rigurosos y experimentación científica. Abarca mecánica clásica lagrangiana y hamiltoniana, mecánica cuántica con ecuación de Schrödinger, estructura atómica, física del átomo de hidrógeno, teoría electromagnética de Maxwell, relatividad especial y general, termodinámica estadística, física de partículas, campos cuánticos y materia condensada. Se utilizan herramientas como análisis tensorial, métodos variacionales, ecuaciones diferenciales parciales, transformadas integrales y simulaciones numéricas en Python y MATLAB. Forma profesionales para investigación científica, física aplicada, modelado computacional, ciencia de datos físicos, instrumentación científica y docencia universitaria.",
+    "terminos_tecnicos_es": [
+      "mecánica cuántica", "ecuación de Schrödinger", "átomo de hidrógeno",
+      "electromagnetismo", "ecuaciones de Maxwell", "relatividad especial",
+      "relatividad general", "termodinámica", "materia condensada",
+      "física de partículas", "tensor", "lagrangiano", "hamiltoniano"
+    ],
+    "terminos_ingles": [
+      "quantum mechanics", "Schrodinger equation", "electromagnetism",
+      "Maxwell equations", "general relativity", "particle physics",
+      "condensed matter", "statistical mechanics"
+    ],
+    "areas_conocimiento": [
+      "Física Teórica", "Física Experimental", "Física Computacional",
+      "Astrofísica", "Materia Condensada", "Óptica"
+    ],
+    "aplicaciones_profesionales": [
+      "Investigación científica", "Simulación física computacional",
+      "Instrumentación científica", "Análisis de datos físicos",
+      "Docencia universitaria"
+    ],
+    "sinonimos": [
+      "Física", "Ciencias Físicas", "Physics"
+    ]
+  },
+  {
+    "id": "ing_computacion",
+    "nombre": "Ingeniería en Computación",
+    "descripcion": "Formación en diseño y desarrollo de sistemas computacionales, algoritmos avanzados y arquitectura de software. Incluye estructuras de datos, análisis y diseño de algoritmos como quicksort y mergesort, inteligencia artificial, aprendizaje automático, redes neuronales, sistemas operativos, bases de datos distribuidas, ciberseguridad, compiladores, arquitectura de computadoras y computación en la nube. Se aplican metodologías de ingeniería de software, optimización algorítmica y desarrollo backend y frontend con tecnologías modernas.",
+    "terminos_tecnicos_es": [
+      "algoritmos", "quicksort", "mergesort", "estructura de datos",
+      "inteligencia artificial", "aprendizaje automático",
+      "redes neuronales", "arquitectura de computadoras"
+    ],
+    "terminos_ingles": [
+      "machine learning", "neural networks",
+      "distributed systems", "cloud computing",
+      "software engineering"
+    ],
+    "areas_conocimiento": [
+      "Algoritmos", "Sistemas Distribuidos",
+      "Inteligencia Artificial", "Ciberseguridad",
+      "Arquitectura de Computadoras"
+    ],
+    "aplicaciones_profesionales": [
+      "Desarrollo de software", "IA y ciencia de datos",
+      "Backend y microservicios", "Ciberseguridad",
+      "Ingeniería en la nube"
+    ],
+    "sinonimos": [
+      "Computación", "Computer Engineering",
+      "Ingeniería de Software"
+    ]
+  },
+  {
+    "id": "ing_quimica",
+    "nombre": "Ingeniería Química",
+    "descripcion": "Carrera enfocada en el diseño, análisis y optimización de procesos químicos industriales. Estudia cinética química, reacciones orgánicas como mecanismos SN1 y SN2, termodinámica química, transferencia de calor y masa, diseño de reactores, equilibrio químico, operaciones unitarias, destilación, absorción, extracción y modelado de procesos industriales mediante simulación computacional.",
+    "terminos_tecnicos_es": [
+      "reacción química", "mecanismo SN1", "mecanismo SN2",
+      "termodinámica química", "diseño de reactores",
+      "transferencia de calor", "operaciones unitarias"
+    ],
+    "terminos_ingles": [
+      "chemical kinetics", "chemical reactor design",
+      "mass transfer", "heat transfer",
+      "process simulation"
+    ],
+    "areas_conocimiento": [
+      "Procesos Industriales", "Cinética Química",
+      "Transferencia de Masa", "Ingeniería de Reactores"
+    ],
+    "aplicaciones_profesionales": [
+      "Industria petroquímica", "Procesamiento de alimentos",
+      "Producción farmacéutica", "Optimización industrial"
+    ],
+    "sinonimos": [
+      "Ingeniería de Procesos", "Chemical Engineering"
+    ]
+  },
+  {
+    "id": "ing_mecatronica_inteligente",
+    "nombre": "Ingeniería en Mecatrónica Inteligente",
+    "descripcion": "Integra mecánica, electrónica, control automático e inteligencia artificial para el diseño de sistemas automatizados y robóticos. Incluye sistemas embebidos, sensores y actuadores, control PID, robótica industrial, visión por computadora, automatización industrial, PLC, modelado dinámico de sistemas y aprendizaje automático aplicado a sistemas físicos.",
+    "terminos_tecnicos_es": [
+      "control PID", "sistemas embebidos",
+      "robótica industrial", "automatización industrial",
+      "visión por computadora"
+    ],
+    "terminos_ingles": [
+      "embedded systems", "robotics",
+      "industrial automation", "computer vision",
+      "control systems"
+    ],
+    "areas_conocimiento": [
+      "Robótica", "Control Automático",
+      "Electrónica", "Inteligencia Artificial Aplicada"
+    ],
+    "aplicaciones_profesionales": [
+      "Automatización industrial",
+      "Robótica avanzada",
+      "Industria 4.0",
+      "Sistemas inteligentes"
+    ],
+  "sinonimos": [
+    "Mecatrónica", "Mechatronics Engineering"
+  ]
+},
+{
+  "id": "lic_quimica",
+    "nombre": "Licenciatura en Química",
+    "descripcion": "Programa centrado en el estudio profundo de la composición, estructura, propiedades y transformaciones de la materia. Incluye química orgánica con mecanismos de reacción, síntesis orgánica, química inorgánica avanzada, química analítica instrumental, espectroscopía, cromatografía, química física con termodinámica y cinética química, química cuántica y modelado molecular computacional. Se emplean técnicas de laboratorio avanzadas y análisis de datos experimentales.",
+    "terminos_tecnicos_es": [
+      "química orgánica", "química inorgánica", "química analítica",
+      "espectroscopía", "cromatografía", "cinética química",
+      "termodinámica química", "modelado molecular"
+    ],
+    "terminos_ingles": [
+      "organic chemistry", "analytical chemistry",
+      "spectroscopy", "chromatography",
+      "chemical thermodynamics"
+    ],
+    "areas_conocimiento": [
+      "Síntesis Orgánica", "Química Analítica",
+      "Fisicoquímica", "Química Computacional"
+    ],
+    "aplicaciones_profesionales": [
+      "Investigación química", "Laboratorios industriales",
+      "Industria farmacéutica", "Control de calidad"
+    ],
+    "sinonimos": [
+      "Ciencias Químicas", "Chemistry"
+    ]
+  },
+  {
+    "id": "qfb",
+    "nombre": "Químico Farmacéutico Biólogo",
+    "descripcion": "Carrera interdisciplinaria enfocada en análisis clínicos, microbiología, farmacología, bioquímica clínica y desarrollo de medicamentos. Incluye inmunología, biología molecular, genética, control sanitario, análisis toxicológico y regulación farmacéutica. Se forman profesionales para laboratorios clínicos, hospitales e industria farmacéutica.",
+    "terminos_tecnicos_es": [
+      "bioquímica clínica", "microbiología",
+      "farmacología", "inmunología",
+      "análisis clínicos", "toxicología"
+    ],
+    "terminos_ingles": [
+      "clinical biochemistry", "microbiology",
+      "pharmacology", "immunology"
+    ],
+    "areas_conocimiento": [
+      "Análisis Clínicos", "Farmacología",
+      "Microbiología", "Biotecnología Médica"
+    ],
+    "aplicaciones_profesionales": [
+      "Laboratorios clínicos",
+      "Industria farmacéutica",
+      "Control sanitario"
+    ],
+    "sinonimos": [
+      "QFB", "Pharmaceutical Biochemistry"
+    ]
+  },
+  {
+    "id": "ing_civil",
+    "nombre": "Ingeniería Civil",
+    "descripcion": "Formación en diseño, construcción y mantenimiento de infraestructura. Incluye mecánica de suelos, estructuras de concreto y acero, hidráulica, ingeniería sísmica, geotecnia, transporte, obras públicas y análisis estructural mediante métodos numéricos.",
+    "terminos_tecnicos_es": [
+      "mecánica de suelos", "análisis estructural",
+      "concreto reforzado", "hidráulica",
+      "ingeniería sísmica"
+    ],
+    "terminos_ingles": [
+      "structural analysis", "geotechnical engineering",
+      "reinforced concrete", "hydraulics"
+    ],
+    "areas_conocimiento": [
+      "Estructuras", "Geotecnia",
+      "Hidráulica", "Infraestructura"
+    ],
+    "aplicaciones_profesionales": [
+      "Construcción", "Diseño estructural",
+      "Supervisión de obra"
+    ],
+    "sinonimos": [
+      "Civil Engineering"
+    ]
+  },
+  {
+    "id": "ing_industrial",
+    "nombre": "Ingeniería Industrial",
+    "descripcion": "Carrera orientada a la optimización de procesos productivos y sistemas organizacionales. Incluye investigación de operaciones, optimización matemática, gestión de calidad, logística, análisis estadístico, simulación de procesos, manufactura esbelta y mejora continua.",
+    "terminos_tecnicos_es": [
+      "investigación de operaciones",
+      "optimización", "logística",
+      "manufactura esbelta",
+      "control estadístico de procesos"
+    ],
+    "terminos_ingles": [
+      "operations research",
+      "lean manufacturing",
+      "process optimization"
+    ],
+    "areas_conocimiento": [
+      "Optimización", "Gestión de Calidad",
+      "Logística", "Producción"
+    ],
+    "aplicaciones_profesionales": [
+      "Gestión industrial",
+      "Optimización empresarial",
+      "Supply chain"
+    ],
+    "sinonimos": [
+      "Industrial Engineering"
+    ]
+  },
+  {
+    "id": "ing_informatica",
+    "nombre": "Ingeniería Informática",
+    "descripcion": "Formación en desarrollo de software, bases de datos, redes de computadoras, sistemas operativos y ciberseguridad. Incluye programación avanzada, arquitectura cliente-servidor, desarrollo web, APIs REST, microservicios y administración de sistemas.",
+    "terminos_tecnicos_es": [
+      "bases de datos", "redes",
+      "microservicios", "API REST",
+      "ciberseguridad"
+    ],
+    "terminos_ingles": [
+      "database systems",
+      "networking",
+      "cybersecurity",
+      "software development"
+    ],
+    "areas_conocimiento": [
+      "Desarrollo de Software",
+      "Redes", "Sistemas"
+    ],
+    "aplicaciones_profesionales": [
+      "Desarrollo backend",
+      "Administración de sistemas",
+      "Ciberseguridad"
+    ],
+    "sinonimos": [
+      "Informática", "Computer Science"
+    ]
+  },
+   {
+    "id": "lic_fisica",
+    "nombre": "Licenciatura en Física",
+    "descripcion": "Programa enfocado en el estudio de las leyes fundamentales de la naturaleza. Incluye mecánica clásica lagrangiana y hamiltoniana, electromagnetismo con ecuaciones de Maxwell, mecánica cuántica con ecuación de Schrödinger, teoría cuántica de campos básica, relatividad especial y general introductoria, física estadística, termodinámica avanzada y métodos matemáticos para física. Se emplean técnicas experimentales y simulaciones computacionales en Python y MATLAB.",
+    "terminos_tecnicos_es": [
+      "mecánica clásica", "ecuaciones de Maxwell", "mecánica cuántica",
+      "ecuación de Schrödinger", "relatividad especial",
+      "relatividad general", "física estadística",
+      "termodinámica", "modelo estándar"
+    ],
+    "terminos_ingles": [
+      "classical mechanics", "quantum mechanics",
+      "Schrodinger equation", "electromagnetism",
+      "general relativity", "statistical physics"
+    ],
+    "areas_conocimiento": [
+      "Física Teórica", "Física Experimental",
+      "Física Cuántica", "Astrofísica",
+      "Materia Condensada"
+    ],
+    "aplicaciones_profesionales": [
+      "Investigación científica",
+      "Modelado físico computacional",
+      "Astrofísica",
+      "Desarrollo tecnológico avanzado"
+    ],
+    "sinonimos": [
+      "Ciencias Físicas", "Physics"
+    ]
+  },
+  {
+    "id": "ing_ciencia_materiales",
+    "nombre": "Ingeniería en Ciencia de Materiales",
+    "descripcion": "Carrera enfocada en el estudio de la estructura, propiedades y procesamiento de materiales metálicos, cerámicos, polímeros y compuestos. Incluye ciencia de materiales, diagramas de fase, cristalografía, propiedades mecánicas, caracterización mediante microscopía electrónica, difracción de rayos X y nanotecnología aplicada.",
+    "terminos_tecnicos_es": [
+      "diagramas de fase", "cristalografía",
+      "microscopía electrónica", "difracción de rayos X",
+      "propiedades mecánicas", "nanomateriales"
+    ],
+    "terminos_ingles": [
+      "materials science", "phase diagrams",
+      "electron microscopy", "nanomaterials"
+    ],
+    "areas_conocimiento": [
+      "Materiales Metálicos",
+      "Materiales Cerámicos",
+      "Polímeros",
+      "Nanotecnología"
+    ],
+    "aplicaciones_profesionales": [
+      "Industria automotriz",
+      "Desarrollo de nuevos materiales",
+      "Industria aeroespacial"
+    ],
+    "sinonimos": [
+      "Materials Engineering"
+    ]
+  },
+  {
+    "id": "ing_alimentos_biotecnologia",
+    "nombre": "Ingeniería en Alimentos y Biotecnología",
+    "descripcion": "Formación en procesamiento de alimentos, biotecnología industrial, microbiología alimentaria, fermentación, ingeniería de bioprocesos y control de calidad. Incluye diseño de plantas industriales, conservación de alimentos, análisis microbiológico y desarrollo de productos alimentarios innovadores.",
+    "terminos_tecnicos_es": [
+      "bioprocesos", "fermentación",
+      "microbiología alimentaria",
+      "ingeniería de alimentos",
+      "control de calidad"
+    ],
+    "terminos_ingles": [
+      "food engineering",
+      "bioprocess engineering",
+      "fermentation technology"
+    ],
+    "areas_conocimiento": [
+      "Biotecnología Industrial",
+      "Procesamiento de Alimentos",
+      "Microbiología"
+    ],
+    "aplicaciones_profesionales": [
+      "Industria alimentaria",
+      "Desarrollo de productos",
+      "Control sanitario"
+    ],
+    "sinonimos": [
+      "Food Engineering", "Biotechnology Engineering"
+    ]
+  },
+  {
+    "id": "ing_topografia",
+    "nombre": "Ingeniería en Topografía Geomática",
+    "descripcion": "Carrera orientada al levantamiento, medición y representación del territorio mediante sistemas de posicionamiento global, cartografía digital, sensores remotos, fotogrametría y sistemas de información geográfica (SIG). Incluye geodesia, modelado del terreno y análisis espacial.",
+    "terminos_tecnicos_es": [
+      "geodesia", "fotogrametría",
+      "sistemas de información geográfica",
+      "GPS diferencial", "cartografía digital"
+    ],
+    "terminos_ingles": [
+      "geomatics", "remote sensing",
+      "GIS", "geodesy"
+    ],
+    "areas_conocimiento": [
+      "Cartografía", "Geodesia",
+      "Análisis Espacial"
+    ],
+    "aplicaciones_profesionales": [
+      "Planeación territorial",
+      "Obras civiles",
+      "Sistemas de navegación"
+    ],
+    "sinonimos": [
+      "Geomática", "Geomatics Engineering"
+    ]
+  },
+  {
+    "id": "ing_robotica",
+    "nombre": "Ingeniería Robótica",
+    "descripcion": "Formación en diseño, programación y control de sistemas robóticos. Incluye cinemática y dinámica de robots, control automático, visión artificial, inteligencia artificial aplicada, sistemas embebidos y automatización industrial.",
+    "terminos_tecnicos_es": [
+      "cinemática de robots",
+      "control automático",
+      "visión artificial",
+      "sistemas embebidos",
+      "robótica móvil"
+    ],
+    "terminos_ingles": [
+      "robot kinematics",
+      "automatic control",
+      "computer vision",
+      "embedded systems"
+    ],
+    "areas_conocimiento": [
+      "Robótica Industrial",
+      "Automatización",
+      "Inteligencia Artificial"
+    ],
+    "aplicaciones_profesionales": [
+      "Industria 4.0",
+      "Automatización industrial",
+      "Robótica autónoma"
+    ],
+    "sinonimos": [
+      "Robotics Engineering"
+    ]
+  }
+
+]
+}
+  

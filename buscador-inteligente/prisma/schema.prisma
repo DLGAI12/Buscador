@@ -1,0 +1,111 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+
+model User {
+  id            String          @id @default(cuid())
+  email         String          @unique
+  passwordHash  String
+  name          String?
+  carrera       String?
+  
+  searches      SearchHistory[]
+  
+  createdAt     DateTime        @default(now())
+  updatedAt     DateTime        @updatedAt
+  
+  @@index([email])
+  @@map("users")
+}
+
+
+
+model Document {
+  id                String          @id @default(cuid())
+  titulo            String
+  texto             String          @db.Text
+  carrera           String
+  confianzaClasif   Float
+  
+  autor             String?
+  
+  // ML Data
+  embedding         String          @db.Text
+  scoresCarreras    Json
+  
+  searchHistory     SearchHistory[]
+  
+  createdAt         DateTime        @default(now())
+  updatedAt         DateTime        @updatedAt
+  
+  @@index([carrera])
+  @@map("documents")
+}
+
+
+
+
+
+model SearchHistory {
+  id                String    @id @default(cuid())
+  
+  userId            String
+  user              User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+  
+  resultadoId       String?
+  resultado         Document? @relation(fields: [resultadoId], references: [id], onDelete: SetNull)
+  
+  consulta          String
+  carreraInferida   String?
+  confianzaInferida Float?
+  filtroCarrera     String?
+  
+  totalResultados   Int
+  clickeado         Boolean   @default(false)
+  posicionClick     Int?
+  tiempoBusqueda    Int
+  
+  createdAt         DateTime  @default(now())
+  
+  @@index([userId])
+  @@index([createdAt])
+  @@map("search_history")
+}
+
+model Carrera {
+  id                String   @id @default(cuid())
+  codigo            String   @unique
+  nombre            String   @unique
+  descripcion       String   @db.Text
+  terminosTecnicos  String[]
+  terminosIngles    String[]
+  areasConocimiento String[]
+  activa            Boolean  @default(true)
+  orden             Int      @default(0)
+  
+  createdAt         DateTime @default(now())
+  updatedAt         DateTime @updatedAt
+  
+  @@index([codigo])
+  @@map("carreras")
+}
+
+
+model CarreraVersion {
+  id                  String   @id @default(cuid())
+  carreraId           String
+  descripcionAnterior String   @db.Text
+  descripcionNueva    String   @db.Text
+  cambiadoPor         String
+  razon               String?
+  createdAt           DateTime @default(now())
+  
+  @@index([carreraId])
+  @@map("carreras_versiones")
+}
